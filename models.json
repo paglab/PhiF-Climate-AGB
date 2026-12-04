@@ -1,0 +1,74 @@
+[
+  {
+    "model": "XGBoost",
+    "feature_combination": "PhiF+GDD+CP",
+    "config": "models/XGBoost/PhiF+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "XGBoost",
+    "feature_combination": "VIs+GDD+CP",
+    "config": "models/XGBoost/VIs+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "XGBoost",
+    "feature_combination": "PhiF+VIs+GDD+CP",
+    "config": "models/XGBoost/PhiF+VIs+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "LightGBM",
+    "feature_combination": "PhiF+GDD+CP",
+    "config": "models/LightGBM/PhiF+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "LightGBM",
+    "feature_combination": "VIs+GDD+CP",
+    "config": "models/LightGBM/VIs+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "LightGBM",
+    "feature_combination": "PhiF+VIs+GDD+CP",
+    "config": "models/LightGBM/PhiF+VIs+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "NODE",
+    "feature_combination": "PhiF+GDD+CP",
+    "config": "models/NODE/PhiF+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "NODE",
+    "feature_combination": "VIs+GDD+CP",
+    "config": "models/NODE/VIs+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "NODE",
+    "feature_combination": "PhiF+VIs+GDD+CP",
+    "config": "models/NODE/PhiF+VIs+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "GANDALF",
+    "feature_combination": "PhiF+GDD+CP",
+    "config": "models/GANDALF/PhiF+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "GANDALF",
+    "feature_combination": "VIs+GDD+CP",
+    "config": "models/GANDALF/VIs+GDD+CP/config.yml",
+    "prediction_ready": true
+  },
+  {
+    "model": "GANDALF",
+    "feature_combination": "PhiF+VIs+GDD+CP",
+    "config": "models/GANDALF/PhiF+VIs+GDD+CP/config.yml",
+    "prediction_ready": true
+  }
+]
