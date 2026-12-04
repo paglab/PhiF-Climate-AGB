@@ -1,0 +1,93 @@
+schema_version: 3
+purpose: inference_only
+model_name: NODE
+feature_combination: VIs+GDD+CP
+model_params:
+  task: regression
+  head: LinearHead
+  head_config:
+    layers: ''
+    activation: ReLU
+    dropout: 0.1
+    use_batch_norm: false
+    initialization: kaiming
+  embedding_dims: null
+  embedding_dropout: 0.0
+  batch_norm_continuous_input: true
+  target_range: null
+  virtual_batch_size: null
+  num_layers: 2
+  num_trees: 5
+  additional_tree_output_dim: 3
+  depth: 2
+  choice_function: entmax15
+  bin_function: entmoid15
+  max_features: null
+  input_dropout: 0.0
+  initialize_response: normal
+  initialize_selection_logits: uniform
+  threshold_init_beta: 1.0
+  threshold_init_cutoff: 1.0
+target_standardization:
+  mean: 5.965922172296296
+  scale: 3.2018237149150925
+prediction_ready: true
+input:
+  columns:
+  - PVI
+  - R587
+  - MCARI1510
+  - RES
+  - RENDVI
+  - TCARI_OSAVI
+  - PRI
+  - R725
+  - R745
+  - R732
+  - R737
+  - GDD
+  - CP
+  standardization:
+    mean:
+    - -0.21306991662037036
+    - 0.061376017254845636
+    - -0.020454418715740743
+    - 0.4181064128611111
+    - 0.46648191329166666
+    - 0.1694237881990741
+    - -0.059332901305555553
+    - 0.16566741377308386
+    - 0.2455449906066764
+    - 0.19631810178590445
+    - 0.21710295143395553
+    - 1513.3000000000002
+    - 443.275
+    scale:
+    - 0.04695416387681379
+    - 0.037179373516703404
+    - 0.01897599982531247
+    - 0.1045070077790033
+    - 0.1661369617196935
+    - 0.07813195727270396
+    - 0.02533487631641135
+    - 0.03152798407497566
+    - 0.028885236238026517
+    - 0.025828082245798488
+    - 0.024676675984473262
+    - 289.21631178064627
+    - 202.74912299440408
+  reflectance_feature_requirement:
+    columns:
+    - R587
+    - R725
+    - R745
+    - R732
+    - R737
+    preprocessing: Savitzky-Golay smoothing across each full original Ref spectrum,
+      then wavelength selection
+    window_length: 11
+    polyorder: 3
+    mode: interp
+    note: Rxxx are already processed features; do not substitute unprocessed Refxxx
+      values.
+weights: model.tensors

@@ -1,0 +1,16 @@
+schema_version: 3
+purpose: inference_only
+model_name: XGBoost
+feature_combination: PhiF+GDD+CP
+prediction_ready: true
+input:
+  columns:
+  - ΦF2
+  - GDD
+  - CP
+  standardization:
+    handler: none
+target_standardization:
+  mean: 5.965922172296296
+  scale: 3.2018237149150925
+weights: model.json

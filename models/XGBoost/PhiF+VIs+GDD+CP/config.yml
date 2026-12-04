@@ -1,0 +1,41 @@
+schema_version: 3
+purpose: inference_only
+model_name: XGBoost
+feature_combination: PhiF+VIs+GDD+CP
+prediction_ready: true
+input:
+  columns:
+  - ΦF2
+  - PVI
+  - R587
+  - MCARI1510
+  - RES
+  - RENDVI
+  - TCARI_OSAVI
+  - PRI
+  - R725
+  - R745
+  - R732
+  - R737
+  - GDD
+  - CP
+  standardization:
+    handler: none
+  reflectance_feature_requirement:
+    columns:
+    - R587
+    - R725
+    - R732
+    - R745
+    - R737
+    preprocessing: Savitzky-Golay smoothing across each full original Ref spectrum,
+      then wavelength selection
+    window_length: 11
+    polyorder: 3
+    mode: interp
+    note: Rxxx are already processed features; do not substitute unprocessed Refxxx
+      values.
+target_standardization:
+  mean: 5.965922172296296
+  scale: 3.2018237149150925
+weights: model.json
